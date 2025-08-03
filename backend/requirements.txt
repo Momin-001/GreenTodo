@@ -1,0 +1,5 @@
+djangorestframework
+django-cors-headers
+django
+django-dotenv
+djangorestframework-simplejwt
